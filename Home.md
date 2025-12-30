@@ -33,22 +33,25 @@ zones.config → Required configuration file.
 
 zones.config defines how frequencies map to phone LED zones and amplitude settings.
 
-It contains multiple phone models. Each model requires a specific number of zones:
-- **Phone 1 (np1)**: 5 zones (simple) or 15 zones (extended)
-- **Phone 2 (np2)**: 33 zones
-- **Phone 2a (np2a)**: 26 zones
-- **Phone 3a (np3a)**: 36 zones
+It contains multiple presets for the different phone models. Each model requires a specific number of zones:
+- **Phone 1**: 5 zones (simple) or 15 zones (extended)
+- **Phone 2**: 33 zones
+- **Phone 2a**: 26 zones
+- **Phone 3a**: 36 zones
 
 Example structure:
 ```json
 {
-  "amp": { 
+  "amp": { //ignore this
     "min": 0.5, 
     "max": 4.0, 
     "target": 3000,
     "percentile": 50
   },
-  "decay-alpha": 0.8,
+
+  "decay-alpha": 0.8, //Controls the time it takes to fade out,
+                     //it's explained in the file itself don't worry
+
   "np1": {
     "description": "Phone 1 with 15 zones",
     "phone_model": "PHONE1",
@@ -71,6 +74,7 @@ Example structure:
 ```
 
 Each zone is defined as `[low_freq, high_freq, "description"]` where frequencies are in Hz.
+You can create presets by adding one t the file, it'll autoaticaly be working with the script. Just choose a different name, like `np1supergood`.
 
 ---
 
