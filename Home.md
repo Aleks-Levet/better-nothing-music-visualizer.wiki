@@ -74,7 +74,7 @@ Example structure:
 ```
 
 Each zone is defined as `[low_freq, high_freq, "description"]` where frequencies are in Hz.
-You can create presets by adding one t the file, it'll autoaticaly be working with the script. Just choose a different name, like `np1supergood`.
+You can create presets by adding one to the file, it'll automatically be working with the script. Just choose a different name, like `np1supergood`.
 
 ---
 
