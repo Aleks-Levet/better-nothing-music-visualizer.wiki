@@ -29,27 +29,48 @@ zones.config → Required configuration file.
 
 ---
 
-## ⚙️ zones.config (not accurate pls remind me)
+## ⚙️ zones.config
 
-`zones.config` defines how frequencies map to phone LED zones and amplitude settings.
+zones.config defines how frequencies map to phone LED zones and amplitude settings.
 
-It can contain multiple phone models, like:
+It contains multiple phone models. Each model requires a specific number of zones:
+- **Phone 1 (np1)**: 5 zones (simple) or 15 zones (extended)
+- **Phone 2 (np2)**: 33 zones
+- **Phone 2a (np2a)**: 26 zones
+- **Phone 3a (np3a)**: 36 zones
 
+Example structure:
 ```json
 {
-  "amp": { "min": 0.5, "max": 2.0, "target": 3000 },
+  "amp": { 
+    "min": 0.5, 
+    "max": 4.0, 
+    "target": 3000,
+    "percentile": 50
+  },
+  "decay-alpha": 0.8,
   "np1": {
+    "description": "Phone 1 with 15 zones",
     "phone_model": "PHONE1",
-    "decay-alpha": 0.9,
-    "zones": [[50, 120], [120, 300], [300, 600], [600, 1200]]
+    "zones": [
+      [200, 600, "Camera glyph"],
+      [2000, 6000, "Essential glyph"],
+      ...
+    ]
   },
   "np2a": {
+    "description": "Phone 2a with 26 zones",
     "phone_model": "PHONE2A",
-    "decay-alpha": 0.88,
-    "zones": [[60, 150], [150, 400], [400, 1000], [1000, 2000]]
+    "zones": [
+      [20, 35, "Zone 1 - Sub bass"],
+      [35, 55, "Zone 2"],
+      ...
+    ]
   }
 }
 ```
+
+Each zone is defined as `[low_freq, high_freq, "description"]` where frequencies are in Hz.
 
 ---
 
