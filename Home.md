@@ -14,7 +14,7 @@ It's recommended to read to full wiki!
 ## 🏗️ First time setup
 ### 🛠 Prerequisites
 
-Make sure you have **Python 3.10+** and **ffmpeg** installed. [How to install FFmpeg](https://ffmpeg.org/download.html))
+Make sure you have **Python 3.14+** and **ffmpeg** installed. [How to install FFmpeg](https://ffmpeg.org/download.html))
 
 ### 📥 Installation
 After you set up the prerequisites install the required Python packages:
