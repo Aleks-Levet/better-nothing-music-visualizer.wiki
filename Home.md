@@ -1,15 +1,22 @@
-# Better-nothing-music-visualizer wiki!
+# 📖 Better-nothing-music-visualizer wiki!
 
 Welcome to the Better-nothing-music-visualizer wiki!
 The usage is pretty simple and straightforward. Nevertheless, we explain the installation, usage, configuration files in detail and also troubleshooting. You can also find out how to make new presets.
 
+# 🚀 Quick Start
+It's recommended to read to full wiki!
+
+1. Drop your song into `/Input`.
+2. Run `python musicViz.py --[your_phone_model]`.
+3. Get your `.ogg` and `.nglyph` from `/Output`.
+
 # How to use `MusicViz.py`
-## First time setup
+## 🏗️ First time setup
 ### 🛠 Prerequisites
 
 Make sure you have **Python 3.10+** and **ffmpeg** installed. [How to install FFmpeg](https://ffmpeg.org/download.html))
 
-### Installation
+### 📥 Installation
 After you set up the prerequisites install the required Python packages:
 
 ```bash
@@ -20,7 +27,7 @@ You can also install the dependencies with the `requirements.txt` file:
 pip install -r requirements.txt
 ```
 
-## Role of each file
+## 📂 Role of each file
 
 ```
 Input/       → Drop your audio files here (`.mp3`, `.m4a`, or `.ogg` are supported).
@@ -39,7 +46,7 @@ It contains multiple presets for the different phone models. Each model requires
 - **Phone 2a**: 26 zones
 - **Phone 3a**: 36 zones
 
-Example structure:
+### 📝 Example structure:
 ```json
 {
   "amp": { //ignore this
@@ -77,7 +84,7 @@ Each zone is defined as `[low_freq, high_freq, "description"]` where frequencies
 You can create presets by adding one to the file, it'll automatically be working with the script. Just choose a different name, like `np1supergood`.
 
 ## ▶️ Usage
-### Normal
+### 🟢 Normal
 
 ```bash
 python musicViz.py --np1
@@ -85,7 +92,7 @@ python musicViz.py --np1
 
 Processes all files in `Input/` using the `np1` config.
 
-### Help
+### 🆘 Help
 
 ```bash
 python musicViz.py
@@ -94,7 +101,7 @@ python musicViz.py
 If no arguments are given, it shows available phone configs listed in 
 `zones.config`.
 
-### Update GlyphModder automatically
+### 🔄Update GlyphModder automatically
 
 ```bash
 python musicViz.py --update
@@ -102,7 +109,7 @@ python musicViz.py --update
 
 Downloads the latest **GlyphModder.py** from SebiAI’s GitHub repo if missing or outdated.
 
-### Generate NGlyph only (no OGG and GlyphModder)
+ ### Generate NGlyph only (no OGG and GlyphModder)
 
 ```bash
 python musicViz.py --nglyph
@@ -110,7 +117,7 @@ python musicViz.py --nglyph
 
 Only produces `.nglyph` files inside `Nglyph/` and skips `GlyphModder.py`.
 
-## The NGlyph Format
+## 🔊 The NGlyph Format
 The output `.nglyph` file is a JSON file containing:
 
 * `VERSION`: format version (currently `1`)
@@ -118,7 +125,7 @@ The output `.nglyph` file is a JSON file containing:
 * `AUTHOR`: the frame-by-frame light intensity data
 * `CUSTOM1`: metadata for the dots in the *Glyph Composer* app.
 
-Example:
+### 🧩 Example:
 
 ```json
 {
@@ -134,7 +141,7 @@ Example:
 
 For full format details, see [`10_The NGlyph File Format.md`](./10_The%20NGlyph%20File%20Format.md).
 
-## Flags/arguments
+## 🚩 Flags/arguments
 
 | Flag                                           | Description                                              |
 | ---------------------------------------------- | -------------------------------------------------------- |
@@ -161,8 +168,7 @@ For full format details, see [`10_The NGlyph File Format.md`](./10_The%20NGlyph%
    Nglyph/mysong.nglyph
    ```
 
-## Troubleshooting
-
+## 🔍 Troubleshooting
 * **Missing zones.config** → Create or download it from the repo.
 * **GlyphModder not found** → Use `--update` to fetch it.
 * **No Input files** → Add your songs in `/Input` first.
