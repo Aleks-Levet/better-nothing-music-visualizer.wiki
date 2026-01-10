@@ -5,10 +5,12 @@ The usage is pretty simple and straightforward. Nevertheless, we explain the ins
 
 # How to use `MusicViz.py`
 ## First time setup
+### 🛠 Prerequisites
 
-Make sure you have **Python** and **ffmpeg** installed.
+Make sure you have **Python 3.10+** and **ffmpeg** installed. [How to install FFmpeg](https://ffmpeg.org/download.html))
 
-Then install the required Python packages:
+### Installation
+After you set up the prerequisites install the required Python packages:
 
 ```bash
 pip install numpy scipy pydub
