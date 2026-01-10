@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ## Role of each file
 
 ```
-Input/       → Drop your audio files here.
+Input/       → Drop your audio files here (`.mp3`, `.m4a`, or `.ogg` are supported).
 Output/      → Final .ogg compositions appear here.
 Nglyph/      → Generated .nglyph files are saved here.
 zones.config → Required configuration file.
