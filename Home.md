@@ -27,8 +27,6 @@ Nglyph/      → Generated .nglyph files are saved here.
 zones.config → Required configuration file.
 ```
 
----
-
 ## ⚙️ zones.config
 
 The zones.config file defines how frequencies map to phone LED zones and amplitude settings.
@@ -110,10 +108,7 @@ python musicViz.py --nglyph
 
 Only produces `.nglyph` files inside `Nglyph/` and skips `GlyphModder.py`.
 
----
-
 ## The NGlyph Format
-
 The output `.nglyph` file is a JSON file containing:
 
 * `VERSION`: format version (currently `1`)
@@ -136,8 +131,6 @@ Example:
 ```
 
 For full format details, see [`10_The NGlyph File Format.md`](./10_The%20NGlyph%20File%20Format.md).
-
----
 
 ## Flags/arguments
 
