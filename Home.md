@@ -1,9 +1,9 @@
-# Welcome to the better-nothing-music-visualizer wiki!
+# Better-nothing-music-visualizer wiki!
 
-***
+Welcome to the Better-nothing-music-visualizer wiki!
+The usage is pretty simple and straightforward. Nevertheless, we explain the installation, usage, configuration files in detail and also troubleshooting. You can also find out how to make new presets.
 
 # How to use `MusicViz.py`
-
 ## First time setup
 
 Make sure you have **Python** and **ffmpeg** installed.
@@ -31,7 +31,7 @@ zones.config → Required configuration file.
 
 ## ⚙️ zones.config
 
-zones.config defines how frequencies map to phone LED zones and amplitude settings.
+The zones.config file defines how frequencies map to phone LED zones and amplitude settings.
 
 It contains multiple presets for the different phone models. Each model requires a specific number of zones:
 - **Phone 1**: 5 zones (simple) or 15 zones (extended)
@@ -76,10 +76,7 @@ Example structure:
 Each zone is defined as `[low_freq, high_freq, "description"]` where frequencies are in Hz.
 You can create presets by adding one to the file, it'll automatically be working with the script. Just choose a different name, like `np1supergood`.
 
----
-
 ## ▶️ Usage
-
 ### Normal
 
 ```bash
